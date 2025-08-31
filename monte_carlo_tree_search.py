@@ -7,7 +7,7 @@ and decision-making problems. This implementation provides a generic framework
 that can be adapted to various domains including parameter calibration,
 game playing, and optimization tasks.
 
-Author: Your Name
+Author: Javad Ghorbani
 License: MIT
 Version: 1.0.0
 """

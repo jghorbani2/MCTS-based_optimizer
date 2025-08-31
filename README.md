@@ -19,8 +19,8 @@ A flexible and extensible Monte Carlo Tree Search implementation for optimizatio
 ### Option 1: Clone the Repository
 
 ```bash
-git clone https://github.com/yourusername/monte-carlo-tree-search.git
-cd monte-carlo-tree-search
+git clone https://github.com/jghorbani2/MCTS-based_optimizer.git
+cd MCTS-based_optimizer
 ```
 
 ### Option 2: Direct Download
@@ -215,9 +215,9 @@ If you use this implementation in your research, please cite:
 ```bibtex
 @misc{mcts-implementation,
   title={Monte Carlo Tree Search Implementation},
-  author={Your Name},
+  author={Javad Ghorbani},
   year={2024},
-  url={https://github.com/yourusername/monte-carlo-tree-search}
+  url={https://github.com/jghorbani2/MCTS-based_optimizer}
 }
 ```
 

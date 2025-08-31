@@ -13,12 +13,12 @@ with open("requirements.txt", "r", encoding="utf-8") as fh:
 setup(
     name="monte-carlo-tree-search",
     version="1.0.0",
-    author="Your Name",
-    author_email="your.email@example.com",
+    author="Javad Ghorbani",
+    author_email="jghorbani2@gmail.com",
     description="A flexible Monte Carlo Tree Search implementation for optimization problems",
     long_description=long_description,
     long_description_content_type="text/markdown",
-    url="https://github.com/yourusername/monte-carlo-tree-search",
+    url="https://github.com/jghorbani2/MCTS-based_optimizer",
     packages=find_packages(),
     classifiers=[
         "Development Status :: 4 - Beta",
@@ -49,8 +49,8 @@ setup(
     },
     keywords="monte-carlo tree-search mcts optimization ai machine-learning",
     project_urls={
-        "Bug Reports": "https://github.com/yourusername/monte-carlo-tree-search/issues",
-        "Source": "https://github.com/yourusername/monte-carlo-tree-search",
-        "Documentation": "https://github.com/yourusername/monte-carlo-tree-search#readme",
+        "Bug Reports": "https://github.com/jghorbani2/MCTS-based_optimizer/issues",
+        "Source": "https://github.com/jghorbani2/MCTS-based_optimizer",
+        "Documentation": "https://github.com/jghorbani2/MCTS-based_optimizer#readme",
     },
 )
