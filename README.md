@@ -187,7 +187,6 @@ This MCTS implementation can be used for:
 
 - **Parameter Optimization**: Calibrate model parameters against experimental data
 - **Function Optimization**: Find optimal solutions for complex functions
-- **Game Playing**: Implement game AI (e.g., Go, Chess)
 - **Reinforcement Learning**: Policy optimization
 - **Engineering Design**: Optimize design parameters with constraints
 - **Hyperparameter Tuning**: Optimize machine learning hyperparameters
@@ -214,7 +213,7 @@ If you use this implementation in your research, please cite:
 
 ```bibtex
 @misc{mcts-implementation,
-  title={Monte Carlo Tree Search Implementation},
+  title={MCTS-Based Optimizer},
   author={Javad Ghorbani},
   year={2024},
   url={https://github.com/jghorbani2/MCTS-based_optimizer}
